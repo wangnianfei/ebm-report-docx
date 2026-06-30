@@ -1,0 +1,13 @@
+{
+  "name": "ebm-report-docx",
+  "version": "1.0.0",
+  "description": "生成中文循证医学报告并排版为正式 DOCX（病例摘要表、治疗路线流程图、文献表+DOI），配套 PubMed MCP。",
+  "author": { "name": "Nianfei Wang" },
+  "keywords": ["循证报告", "EBM", "DOCX", "临床", "PubMed", "诊疗方案"],
+  "mcpServers": {
+    "pubmed": {
+      "type": "http",
+      "url": "https://pubmed.mcp.claude.com/mcp"
+    }
+  }
+}

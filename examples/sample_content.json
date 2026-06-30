@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title_lines": ["复发/播散性中枢神经系统", "非生殖细胞瘤性恶性生殖细胞肿瘤（含胚胎癌成分）"],
+    "subtitle": "全身治疗循证医学报告",
+    "subtitle_en": "Evidence-Based Treatment Report · Relapsed/Disseminated CNS NGGCT",
+    "source_line": "证据来源：PubMed 系统检索 + 公开循证资源",
+    "date": "2026-06-30",
+    "header": "复发/播散性中枢恶性 NGGCT · 全身治疗循证报告",
+    "footer_note": "证据综合 · 非个体化医嘱",
+    "body_font": "PingFang SC",
+    "page": "A4"
+  },
+  "disclaimer": "本报告系基于现有文献的证据综合，供多学科团队（MDT）与主管医师决策参考，不能替代主管团队基于完整病例资料的个体化判断；所列方案剂量为文献参考值，实际用药须严格遵循所在中心方案。本报告非个体化医嘱。",
+  "sections": [
+    {
+      "heading": "一、病例摘要",
+      "blocks": [
+        { "type": "keyvalue", "rows": [
+          ["病理类型", "颅内混合型生殖细胞肿瘤（含胚胎癌成分）→ 归类为恶性 NGGCT"],
+          ["既往治疗", "手术切除 + 全脑全脊髓放疗（CSI）+ 含 EP 及紫杉醇的化疗"],
+          ["当前疾病状态", "全身播散：颅内播散 + 骨（颅外）转移"],
+          ["已暴露药物", "依托泊苷（E）、顺铂（P）、紫杉醇（T）"],
+          ["临床定位", "一线规范多模式治疗后复发、且颅外播散、铂类暴露后的难治状态"]
+        ]},
+        { "type": "para", "text": "**预后定位：** CSI 后复发的恶性 NGGCT、且出现颅外播散者，多中心数据示 5 年总生存仅约 9%；少数长期存活者均接受 thiotepa 为基础的大剂量化疗 + 自体干细胞回输（HDCT+ASCR）联合手术/再程放疗。" }
+      ]
+    },
+    {
+      "heading": "二、核心推荐（结论先行）",
+      "blocks": [
+        { "type": "h2", "text": "A. 治愈意图路径（首选）" },
+        { "type": "numbers", "ref": "a", "items": [
+          "**减瘤性常规化疗（2–4 周期）**：铂难治背景首选 GOP 或 GemOx；非绝对铂难治可选 TIP（异环磷酰胺为新药）。",
+          "**序贯 thiotepa 为基础 HDCT + 自体干细胞回输**：CNS 首选 TCE；体系常用 TI-CE。",
+          "**局部巩固**：残留灶手术；CNS 再程放疗/SRS；骨转移姑息放疗。"
+        ]},
+        { "type": "h2", "text": "B. 不推荐作为常规" },
+        { "type": "bullets", "items": [
+          "**免疫检查点抑制剂单药**：GCT 证据为阴性，仅限临床试验。",
+          "目前无确证有效的靶向药物。"
+        ]}
+      ]
+    },
+    {
+      "heading": "三、推荐治疗路线流程图",
+      "page_break": true,
+      "blocks": [
+        { "type": "para", "text": "下图汇总治愈意图与姑息/控制两条路径、决策分支与贯穿措施，供 MDT 快速参照。" },
+        { "type": "image", "path": "flowchart.png", "caption": "治疗路线流程图", "width": 540 }
+      ]
+    },
+    {
+      "heading": "四、证据详解",
+      "page_break": true,
+      "blocks": [
+        { "type": "h2", "text": "1. 常规剂量挽救化疗" },
+        { "type": "para", "text": "系统综述指出三联 GOP + 残留灶切除疗效最佳（客观缓解约 51%，长期生存约 10–15%）；含胚胎癌者对 GemOx 可能相对敏感（De Giorgi 2006）。本例已用紫杉醇+顺铂，异环磷酰胺为新增药，TIP 仍是合理减瘤选择。" },
+        { "type": "h2", "text": "2. 大剂量化疗 + 自体干细胞回输（HDCT+ASCR）" },
+        { "type": "bullets", "items": [
+          "Modak 2004：thiotepa-HDCT 4 年 OS 57%，但 NGGCT 仅 33%，低肿瘤负荷/化疗敏感者获益最大。",
+          "Murray 2017：复发恶性 NGGCT 5 年 OS 仅 9%，存活者均为 thiotepa-HDCT 联合手术/放疗。"
+        ]},
+        { "type": "callout", "style": "info", "title": "随机证据现状",
+          "text": "随机 III 期 TIGER（TIP vs TI-CE 作为首次挽救，主要终点 OS）已完成入组、结果尚未发表；阳性数据出炉前，HDCT 在 CNS-NGGCT 复发中的应用主要基于回顾性/单臂证据。" },
+        { "type": "h2", "text": "3. 免疫检查点抑制剂——证据为阴性" },
+        { "type": "para", "text": "Adra 2018（Hoosier GU14-206）：12 例铂难治 GCT 用帕博利珠单抗，无一例客观缓解。免疫单药不作为常规挽救手段。" }
+      ]
+    },
+    {
+      "heading": "五、分层推荐路线",
+      "blocks": [
+        { "type": "table",
+          "headers": ["临床情景", "推荐路线"],
+          "widths": [3300, 5726],
+          "rows": [
+            ["体能好、未做过 HDCT、标志物可评估", "GOP/TIP 减瘤 → TCE/TI-CE HDCT+ASCR → 残留灶手术 + 局部放疗"],
+            ["含胚胎癌、对 GemOx 可能敏感", "优先试 GemOx/GEMPOX 评估应答，敏感者桥接 HDCT"],
+            ["已做过 HDCT 或体能差", "常规挽救化疗 + 骨转移放疗 + 骨改良药 + 姑息"],
+            ["任何情景", "优先评估临床试验入组；全程 MDT"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "六、关键临床决策要点",
+      "blocks": [
+        { "type": "bullets", "items": [
+          "**标志物**：AFP/β-hCG 动态是疗效与“绝对铂难治”判定核心。",
+          "**铂难治定义**：距末次铂类 < 4 周进展为绝对难治，疗效更差。",
+          "**HDCT 适应性**：评估骨髓储备（CSI+多线化疗者动员可能困难）、肾/听力、肺。"
+        ]}
+      ]
+    }
+  ],
+  "references_heading": "参考文献（PubMed 检索，附 DOI）",
+  "references_note": "文献来源：PubMed 及公开循证资源；TIGER 试验状态来自 EORTC/Alliance 公开公告。",
+  "references": [
+    { "num": 1, "authors": "Oing C, et al.", "journal": "World J Urol · 2017", "topic": "铂类难治 GCT 治疗综述；GOP 为标准", "doi": "10.1007/s00345-016-1898-z" },
+    { "num": 2, "authors": "Perez-Somarriba M, et al.", "journal": "Pediatr Blood Cancer · 2019", "topic": "GEMPOX 治疗复发颅内 NGGCT，标志物正常化", "doi": "10.1002/pbc.28089" },
+    { "num": 3, "authors": "De Giorgi U, et al.", "journal": "Eur Urol · 2006", "topic": "GemOx 用于顺铂难治 NSGCT；胚胎癌获持久缓解", "doi": "10.1016/j.eururo.2006.05.011" },
+    { "num": 4, "authors": "Modak S, et al.", "journal": "J Clin Oncol · 2004", "topic": "thiotepa-HDCT+ASCR 治疗复发/进展 CNS-GCT", "doi": "10.1200/JCO.2004.11.053" },
+    { "num": 5, "authors": "Murray MJ, et al.", "journal": "Int J Cancer · 2017", "topic": "复发颅内 GCT 队列；恶性 NGGCT 5 年 OS≈9%", "doi": "10.1002/ijc.30755" },
+    { "num": 6, "authors": "Adra N, et al.", "journal": "Ann Oncol · 2018", "topic": "帕博利珠单抗治铂难治 GCT（Hoosier GU14-206），阴性", "doi": "10.1093/annonc/mdx680" }
+  ],
+  "flowchart": {
+    "title": "复发/播散性中枢恶性 NGGCT（含胚胎癌）全身治疗推荐路线",
+    "top": "确诊：颅内播散 + 骨（颅外）转移；既往手术+CSI+EP/紫杉醇\n复发性恶性 NGGCT，铂类暴露后",
+    "assessment": "基线评估：AFP/β-hCG 动态 · KPS/体能 · 器官功能(肾/听力/肺) · 骨髓储备/干细胞动员 · 播散范围",
+    "decision": "体能/器官功能良好\n且既往未行 HDCT？",
+    "yes_label": "是", "no_label": "否",
+    "path_a": { "title": "路径 A · 治愈意图", "steps": [
+      { "kind": "chemo", "text": "① 减瘤性常规挽救化疗 2–4 周期\nGOP / GemOx（含胚胎癌优先）\n或 TIP（异环磷酰胺为新药）" },
+      { "kind": "hdct", "text": "② thiotepa 为基础大剂量化疗\n+ 自体干细胞回输（HDCT+ASCR）\nCNS 首选 TCE；体系可用 TI-CE" },
+      { "kind": "local", "text": "③ 局部巩固\n· 残留可切除灶手术\n· CNS 病灶再程放疗 / SRS\n· 骨转移灶姑息放疗" }
+    ]},
+    "path_b": { "title": "路径 B · 姑息 / 控制", "steps": [
+      { "text": "常规挽救化疗控制\nGOP / GemOx / 紫杉醇-吉西他滨\n+ 骨转移姑息放疗\n+ 骨改良药（地舒单抗/唑来膦酸）" },
+      { "text": "早期姑息整合治疗\n症状控制 · 心理/家庭支持\n目标:延长生存与生活质量" }
+    ]},
+    "crosscutting": "贯穿全程：① 优先评估并入组临床试验   ② 全程 MDT（神经外科·神经肿瘤·放疗·移植·姑息）",
+    "not_recommended": "× 不推荐作为常规：免疫检查点抑制剂单药（GCT 证据阴性）\n× 目前无确证有效的靶向药物 — 仅限临床试验探索",
+    "prognosis": "预后提示：CSI 后复发恶性 NGGCT 伴颅外播散 5 年 OS≈9%；长期存活者多接受 thiotepa-HDCT+ASCR 联合手术/再放疗",
+    "disclaimer": "本流程图为证据综合，供 MDT 与主管医师决策参考，方案剂量须遵循所在中心方案；非个体化医嘱。",
+    "legend": [["治愈意图路径", "A"], ["局部巩固", "LOCAL"], ["姑息/控制路径", "B"], ["贯穿措施", "CROSS"], ["不推荐/警示", "NOTE"]]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ebm-report-docx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evidence-based clinical report → Chinese DOCX skill (docx-js generator).",
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
